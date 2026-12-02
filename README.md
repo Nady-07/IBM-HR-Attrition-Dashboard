@@ -5,7 +5,7 @@
 ![Domain](https://img.shields.io/badge/DOMAIN-HR_ATTRITION-3D3D3D?style=flat-square&labelColor=1D1D1D)
 ![License](https://img.shields.io/badge/LICENSE-MIT-3D3D3D?style=flat-square&labelColor=1D1D1D)
 
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/#portfolio) · [Download .PBIX File](./IBM_HR_Project.pbix) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
+[Live Portfolio ↗](https://mohamedalnady.com/#portfolio) · [Download .PBIX File](./IBM_HR_Project.pbix) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
 
 A 4-page Power BI report that shows **who leaves a company, why, and what HR can do about it**. It analyzes 1,470 employee records across demographics, career stage, compensation and satisfaction, using a star-schema model and 51 DAX measures.
 
@@ -133,4 +133,4 @@ Licensed under the [MIT License](./LICENSE).
 ---
 
 **Mohamed Al Nady** — *Data & Business Intelligence Analyst*  
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
+[Live Portfolio ↗](https://mohamedalnady.com/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
